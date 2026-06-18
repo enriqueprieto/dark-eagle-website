@@ -27,3 +27,6 @@ pnpm-debug.log*
 # Cache
 .cache/
 *.tsbuildinfo
+
+.cursor/context/*.gif
+.cursor/context/*.webm
