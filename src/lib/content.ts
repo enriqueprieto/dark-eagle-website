@@ -1,13 +1,30 @@
 export const content = {
   hero: {
     eyebrow: 'Cibersegurança estratégica',
-    title: 'Transformamos Segurança em',
-    titleHighlight: 'Vantagem Competitiva',
+    title: 'TRANSFORMAMOS SEGURANÇA EM',
+    titleHighlight: 'VANTAGEM COMPETITIVA',
     description:
       'Ajudamos organizações a crescerem de forma segura, protegendo ativos digitais, reputação e a confiança de seus clientes.',
     ctaPrimary: 'Fale conosco',
     ctaSecondary: 'Conheça a empresa',
   },
+
+  highlights: [
+    {
+      id: 'expertise',
+      eyebrow: 'Expertise comprovada',
+      title: 'Segurança ofensiva e defensiva para aplicações críticas',
+      href: '/#servicos',
+      cta: 'Conheça nossos serviços →',
+    },
+    {
+      id: 'devsecops',
+      eyebrow: 'DevSecOps',
+      title: 'Integre segurança desde a concepção do seu software',
+      href: '/about',
+      cta: 'Saiba mais →',
+    },
+  ],
 
   about: {
     eyebrow: 'Sobre Nós',
@@ -114,10 +131,11 @@ export const content = {
   },
 
   cta: {
-    title: 'Pronto para transformar segurança em vantagem competitiva?',
+    eyebrow: 'Seus dados. Nossa expertise.',
+    title: 'Eleve sua cibersegurança com a Dark Eagle',
     description:
       'Vamos conversar sobre como fortalecer a maturidade de segurança da sua organização e proteger seus ativos digitais.',
-    button: 'Agende uma consultoria',
+    button: 'Agende uma consultoria →',
   },
 
   contact: {

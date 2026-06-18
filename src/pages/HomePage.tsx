@@ -3,6 +3,9 @@ import { lazy, Suspense } from 'react';
 const HeroSection = lazy(() =>
   import('@/sections/HeroSection').then((m) => ({ default: m.HeroSection })),
 );
+const HighlightsSection = lazy(() =>
+  import('@/sections/HighlightsSection').then((m) => ({ default: m.HighlightsSection })),
+);
 const AboutSection = lazy(() =>
   import('@/sections/AboutSection').then((m) => ({ default: m.AboutSection })),
 );
@@ -30,6 +33,9 @@ export function HomePage() {
     <>
       <Suspense fallback={<SectionFallback />}>
         <HeroSection />
+      </Suspense>
+      <Suspense fallback={<SectionFallback />}>
+        <HighlightsSection />
       </Suspense>
       <Suspense fallback={<SectionFallback />}>
         <AboutSection />

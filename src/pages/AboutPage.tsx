@@ -16,25 +16,36 @@ export function AboutPage() {
         path="/about"
       />
 
-      <section className="py-20 sm:py-28">
+      <section className="section-light py-20 sm:py-28">
         <Container>
-          <SectionHeading eyebrow={about.eyebrow} title={about.title} />
+          <SectionHeading
+            eyebrow={about.eyebrow}
+            title={about.title}
+            theme="light"
+            align="left"
+            className="max-w-2xl"
+          />
 
-          <div className="mx-auto mt-12 max-w-3xl space-y-6">
+          <div className="mt-12 max-w-3xl space-y-6">
             {about.paragraphs.map((paragraph, index) => (
               <FadeIn key={index} delay={index * 0.1}>
-                <p className="text-lg leading-relaxed text-gray-400">{paragraph}</p>
+                <p className="text-lg leading-relaxed text-gray-600">{paragraph}</p>
               </FadeIn>
             ))}
           </div>
         </Container>
       </section>
 
-      <section className="border-t border-gray-800/60 bg-surface-elevated py-20 sm:py-28">
+      <section className="section-dark py-20 sm:py-28">
         <Container>
-          <SectionHeading eyebrow={purpose.eyebrow} title={purpose.title} />
+          <SectionHeading
+            eyebrow={purpose.eyebrow}
+            title={purpose.title}
+            align="left"
+            className="max-w-2xl"
+          />
 
-          <div className="mx-auto mt-12 max-w-3xl space-y-6">
+          <div className="mt-12 max-w-3xl space-y-6">
             {purpose.paragraphs.map((paragraph, index) => (
               <FadeIn key={index} delay={index * 0.1}>
                 <p className="text-lg leading-relaxed text-gray-400">{paragraph}</p>

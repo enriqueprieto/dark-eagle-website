@@ -1,34 +1,27 @@
-import { Container } from '@/components/ui/Container';
 import { ButtonLink } from '@/components/ui/ButtonLink';
+import { EyebrowLabel } from '@/components/ui/EyebrowLabel';
 import { FadeIn } from '@/components/animations/FadeIn';
 import { content } from '@/lib/content';
-import { ArrowRight } from 'lucide-react';
 
 export function CtaSection() {
   const { cta } = content;
 
   return (
-    <section className="border-t border-gray-800/60 py-20 sm:py-28">
-      <Container>
+    <section className="bg-gradient-cta py-20 sm:py-24">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <FadeIn>
-          <div className="relative overflow-hidden rounded-3xl border border-brand-500/20 bg-gradient-to-br from-brand-950 to-surface-elevated px-8 py-16 text-center sm:px-16">
-            <div
-              className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-brand-600/10 to-transparent"
-              aria-hidden="true"
-            />
-            <div className="relative">
-              <h2 className="text-balance text-3xl font-bold text-white sm:text-4xl">
-                {cta.title}
-              </h2>
-              <p className="mx-auto mt-4 max-w-xl text-gray-400">{cta.description}</p>
-              <ButtonLink to="/contact" size="lg" className="mt-8">
-                {cta.button}
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </ButtonLink>
-            </div>
+          <div className="max-w-3xl">
+            <EyebrowLabel className="!text-white/80">{cta.eyebrow}</EyebrowLabel>
+            <h2 className="mt-4 text-balance text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
+              {cta.title}
+            </h2>
+            <p className="mt-4 max-w-xl text-lg text-white/80">{cta.description}</p>
+            <ButtonLink to="/contact" variant="white" size="lg" className="mt-8">
+              {cta.button}
+            </ButtonLink>
           </div>
         </FadeIn>
-      </Container>
+      </div>
     </section>
   );
 }

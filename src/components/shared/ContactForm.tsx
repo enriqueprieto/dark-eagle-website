@@ -64,16 +64,18 @@ export function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit(onSubmit)}
-      className="space-y-6 rounded-2xl border border-gray-800 bg-surface-elevated p-8"
+      className="card-light space-y-6 p-8"
       noValidate
     >
       <Input
+        theme="light"
         label={contact.form.name}
         placeholder={contact.form.namePlaceholder}
         error={errors.name?.message}
         {...register('name')}
       />
       <Input
+        theme="light"
         label={contact.form.email}
         type="email"
         placeholder={contact.form.emailPlaceholder}
@@ -81,12 +83,14 @@ export function ContactForm() {
         {...register('email')}
       />
       <Input
+        theme="light"
         label={contact.form.company}
         placeholder={contact.form.companyPlaceholder}
         error={errors.company?.message}
         {...register('company')}
       />
       <Textarea
+        theme="light"
         label={contact.form.message}
         placeholder={contact.form.messagePlaceholder}
         error={errors.message?.message}
@@ -99,7 +103,12 @@ export function ContactForm() {
         </p>
       )}
 
-      <Button type="submit" className="w-full" disabled={mutation.isPending}>
+      <Button
+        type="submit"
+        className="w-full"
+        variant="gradient"
+        disabled={mutation.isPending}
+      >
         {mutation.isPending ? (
           <>
             <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
